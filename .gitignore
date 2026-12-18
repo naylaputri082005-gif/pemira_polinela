@@ -1,0 +1,102 @@
+# ==============================================================================
+# PEMIRA POLINELA — Root .gitignore (Keamanan & Kebersihan Repositori)
+# ==============================================================================
+
+# 1. Environment & Credentials (JANGAN PERNAH di-commit!)
+.env
+.env.local
+.env.*.local
+.env.backup
+.env.production
+.env.development
+.env.staging
+!.env.example
+**/.env
+**/.env.local
+**/.env.*.local
+**/.env.backup
+**/.env.production
+**/.env.development
+**/.env.staging
+!**/.env.example
+
+# 2. Private Keys, Certificates, Secrets & Tokens
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+oauth-*.key
+credentials.json
+secrets.json
+service-account*.json
+*.htpasswd
+
+# 3. Database Dumps & Local DB Files (mencegah kebocoran data pemilih/audit)
+*.sql
+*.sql.gz
+*.sql.zip
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+backup_*.sql
+
+# 4. Laravel Private Storage, Uploads, Sessions, Cache & Logs
+backend/pemira-api/storage/app/private/
+backend/pemira-api/storage/app/public/*
+!backend/pemira-api/storage/app/public/.gitignore
+backend/pemira-api/storage/framework/cache/data/*
+!backend/pemira-api/storage/framework/cache/data/.gitignore
+backend/pemira-api/storage/framework/sessions/*
+!backend/pemira-api/storage/framework/sessions/.gitignore
+backend/pemira-api/storage/framework/testing/*
+!backend/pemira-api/storage/framework/testing/.gitignore
+backend/pemira-api/storage/framework/views/*
+!backend/pemira-api/storage/framework/views/.gitignore
+backend/pemira-api/storage/logs/*
+!backend/pemira-api/storage/logs/.gitignore
+backend/pemira-api/bootstrap/cache/*.php
+backend/pemira-api/public/storage
+backend/pemira-api/public/hot
+backend/pemira-api/.phpunit.result.cache
+
+# 5. Dependencies & Build Artifacts
+vendor/
+**/vendor/
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+coverage/
+**/coverage/
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# 6. Logs & Debug Files
+*.log
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 7. OS, Editor & Miscellaneous
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
